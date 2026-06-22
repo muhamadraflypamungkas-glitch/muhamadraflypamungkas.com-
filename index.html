@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pamungkas Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage">
+    <div class="login-box">
+        <h2>Login Pamungkas Store</h2>
+        <input type="text" placeholder="Versi Demo (Isi bebas)">
+        <input type="password" placeholder="Versi Demo (Isi bebas)">
+        <button onclick="masuk()">Masuk</button>
+    </div>
+</div>
+
+<!-- MAIN -->
+<div id="mainPage">
+
+<header>
+    <h1>Pamungkas Store</h1>
+</header>
+
+<section class="hero">
+    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200">
+    <h1>Selamat Datang di Pamungkas Store</h1>
+    <p>Barang eksklusif berkualitas tinggi dengan harga terbaik.</p>
+</section>
+
+<section class="products">
+
+    <!-- ADIDAS -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600">
+        <div class="card-content">
+            <h3>Adidas Ultraboost</h3>
+            <p>Sepatu premium nyaman untuk aktivitas sehari-hari.</p>
+            <div class="price">Rp2.300.000</div>
+            <a href="#contact">Hubungi Saya</a>
+        </div>
+    </div>
+
+    <!-- IPHONE -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=600">
+        <div class="card-content">
+            <h3>iPhone 17 Basic</h3>
+            <p>Smartphone yang kencang dan tentunya elegan untuk kehidupan anda.</p>
+            <div class="price">Rp17.999.000</div>
+            <a href="#contact">Hubungi Saya</a>
+        </div>
+    </div>
+
+    <!-- TURTLENECK (UPDATED FOTO) -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=600">
+        <div class="card-content">
+            <h3>Kameja Classy 3 Colour</h3>
+            <p>Fashion classy dengan bahan berkualitas tinggi, sudah include 3 warna sekaligus.</p>
+            <div class="price">Rp750.000</div>
+            <a href="#contact">Hubungi Saya</a>
+        </div>
+    </div>
+
+    <!-- JAM TANGAN (TETAP ADA) -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600">
+        <div class="card-content">
+            <h3>Casio G-Shock</h3>
+            <p>Jam tangan kuat, tahan banting, dan stylish.</p>
+            <div class="price">Rp1.600.000</div>
+            <a href="#contact">Hubungi Saya</a>
+        </div>
+    </div>
+
+    <!-- DIOR SAUVAGE -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=600">
+        <div class="card-content">
+            <h3>Dior Sauvage</h3>
+            <p>Parfum maskulin dengan aroma premium elegan.</p>
+            <div class="price">Rp2.100.000</div>
+            <a href="#contact">Hubungi Saya</a>
+        </div>
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+    <h2>Kontak Saya</h2>
+    <p>📱 WhatsApp: 0851-4759-3664</p>
+    <p>📷 Instagram: @pamungkasstore</p>
+    <p>🐦 Twitter/X: @pamungkasstore</p>
+    <p>📧 Email: pamungkasstore@gmail.com</p>
+</section>
+
+</div>
+
+<script>
+function masuk(){
+    document.getElementById("loginPage").style.display="none";
+    document.getElementById("mainPage").style.display="block";
+}
+</script>
+
+</body>
+</html>
